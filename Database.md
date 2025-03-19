@@ -28,10 +28,10 @@ Here is the database document store schema:
       "date": "2024-03-22T20:00:00Z",
       "location": "Alice's House",
       "host": "player1@example.com",
-      "game_votes": [ // Standard value is 0
+      "game_votes": [
         {
           "game": "Chess",
-          "votes": 1
+          "votes": 1 // Standard value is 0
         },
         {
           "game": "Memory",
