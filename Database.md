@@ -24,6 +24,7 @@ Here is the database document store schema:
   "events": [
     {
       "event_id": "evt123",
+      "event_status": "created", // created or done 
       "date": "2024-03-22T20:00:00Z",
       "location": "Alice's House",
       "host": "player1@example.com",
