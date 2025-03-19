@@ -6,17 +6,17 @@ Here is the database document store schema:
   "groupname": "Friday Gamers",
   "grouppassword": "secure123",
   "created_at": "2024-03-19T18:30:00Z",
-  "users": [
+  "players": [
     {
-      "usermail": "player1@example.com",
+      "email": "player1@example.com",
       "name": "Alice"
     },
     {
-      "usermail": "player2@example.com",
+      "email": "player2@example.com",
       "name": "Bob"
     },
     {
-      "usermail": "player3@example.com",
+      "email": "player3@example.com",
       "name": "Charlie"
     }
   ],
