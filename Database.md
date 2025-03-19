@@ -28,11 +28,16 @@ Here is the database document store schema:
       "date": "2024-03-22T20:00:00Z",
       "location": "Alice's House",
       "host": "player1@example.com",
-      "suggested_games": ["Catan", "Carcassonne"],
-      "votes": {
-        "player1@example.com": "Catan",
-        "player2@example.com": "Carcassonne"
-      },
+      "game_votes": [ // Standard value is 0
+        {
+          "game": "Chess",
+          "votes": 1
+        },
+        {
+          "game": "Memory",
+          "votes": 1
+        }
+      ],
       "ratings": {
         "host": 5,
         "food": 4,
