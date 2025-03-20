@@ -39,7 +39,7 @@ zu verpassen.**
 **Als Spieler:in möchte ich, dass sich die Gruppe immer turnusmäßig bei einem:einer anderen Spieler:in zu
 Hause trifft, damit die mit der Einladung verbundenen Aufwände gleich verteilt sind.**
 - Players are stored one after the next in document store, so when we fetch players in a array, players are numbered for example from 0 - 6 when the players table consists of 7 players. In "next_host_index" field we save the latest host, so to find out the host just calculate next_host_index +1 and check what player is listed with that certain number.
-- Send a notification who is the next to host a event. This person shall create the next event.
+- Send a notification who is the next in the row to host an event. This person shall create the next event.
 
 
 **Als Spieler:in möchte ich ein oder mehrere Spiele vorschlagen können, um den Spieleabend mitgestalten
