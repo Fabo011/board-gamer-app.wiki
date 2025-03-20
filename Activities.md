@@ -26,7 +26,7 @@ In general we should use MVC (Model View Controller) that we can develop on the 
 
 ### Requirements
 
-Note: Every requirements shall have there own Java Object Model and shall then be imported in controler MainActivity in our case probably dashboard activity.
+Note: Every requirement shall have there own Java Object Model and shall then be imported in controler MainActivity in our case probably dashboard activity.
 
 **Als Spieler:in möchte ich immer wissen, wann und wo der nächste Spieltermin stattfindet, um ihn nicht
 zu verpassen.**
