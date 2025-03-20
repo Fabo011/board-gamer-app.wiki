@@ -1,8 +1,12 @@
 ![board-game-app-activities-without-login](https://github.com/user-attachments/assets/998baf10-7398-45eb-a7f1-93f275b21188)
 
 1. Group assignment activity. The user can create a group or assign to an existing group. 
-- Toggle on means create a new group with entered group name and group password. Check if the group already exists. Check if the password is correct.
-- Toggle of means the group already exist. Search for the group in the database and check the password and set the user in players database table (if not inserted) yet.
+- Toggle on means create a new group with entered group name and group password. 
+- Check if the group name already exists.
+- Toggle of means the group already exist. 
+- Search for the group in the database and check the group password.
+- Add the player in players database collection if not exist.
+- Save "fcm_token" to player.
 2. Dashboard activity.
 
 ### Implementation
@@ -38,7 +42,7 @@ zu verpassen.**
 **Als Spieler:in möchte ich, dass sich die Gruppe immer turnusmäßig bei einem:einer anderen Spieler:in zu
 Hause trifft, damit die mit der Einladung verbundenen Aufwände gleich verteilt sind.**
 - Players are stored one after the next in document store, so when we fetch players in a array, players are numbered for example from 0 - 6 when the players table consists of 7 players. In "next_host_index" field we save the latest host, so to find out the host just calculate next_host_index +1 and check what player is listed with that certain number.
-- Send a notification who is the next in the row to host an event. This person shall create the next event.
+- Send a notification in the group with fcm_tokens who`s the next in the row to host an event. This person shall create the next event.
 
 
 **Als Spieler:in möchte ich ein oder mehrere Spiele vorschlagen können, um den Spieleabend mitgestalten
@@ -58,4 +62,4 @@ Termin bewerten können.**
 
 **Als Spieler:in möchte ich allen anderen Spieler:innen schnell eine Nachricht zukommen lassen können,
 um mich entschuldigen zu können, falls ich mich verspäten sollte.**
-- Just send a notification.
+- Just send a notification to the players in the group with fcm_tokens
