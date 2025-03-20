@@ -14,19 +14,6 @@ In general we should use MVC (Model View Controller) that we can develop on the 
 
 ![MVC-Architecture](https://github.com/user-attachments/assets/da29b212-e31a-4c1f-85c7-6e6ced706d5a)
 
-**Differences between sql and document store in terms of naming.**
-
-| SQL Term      | Document Store Equivalent |
-|--------------|--------------------------|
-| Database     | Database (same term)     |
-| Table        | Collection                |
-| Row          | Document                  |
-| Column       | Field                     |
-| Foreign Key  | Reference (if needed)    |
-| Index        | Index (same term)         |
-| Join         | Embedded Documents / Manual Reference |
-
-
 ### Requirements
 
 Note: Every requirement shall have there own Java Object Model and shall then be imported in controler MainActivity in our case probably dashboard activity.
