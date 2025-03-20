@@ -1,6 +1,6 @@
 Since Firebase uses a NoSQL structure, we should think in terms of documents rather than traditional relational tables. The best approach is to have a single Firestore collection where each document represents a game group and contains embedded data for all functionalities.
 
-### Database document store schema:
+### Database document store schema
 ```json
 {
   "groupname": "Friday Gamers",
