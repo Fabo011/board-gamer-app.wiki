@@ -34,6 +34,7 @@ zu verpassen.**
 - Save event in events collection, see database docs.
 - Fetch data from database events collection.
 - Visualize data (events) in app.
+- The latest event shall be visualized first.
 
 **Als Spieler:in möchte ich, dass sich die Gruppe immer turnusmäßig bei einem:einer anderen Spieler:in zu
 Hause trifft, damit die mit der Einladung verbundenen Aufwände gleich verteilt sind.**
