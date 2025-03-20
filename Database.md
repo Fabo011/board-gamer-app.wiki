@@ -8,16 +8,16 @@ Since Firebase uses a NoSQL structure, we should think in terms of documents rat
   "created_at": "2024-03-19T18:30:00Z",
   "players": [
     {
-      "email": "player1@example.com",
-      "name": "Alice"
+      "name": "Alice",
+      "fcm_token": "fcm_token_123"
     },
     {
-      "email": "player2@example.com",
-      "name": "Bob"
+      "name": "Bob",
+      "fcm_token": "fcm_token_456"
     },
     {
-      "email": "player3@example.com",
-      "name": "Charlie"
+      "name": "Charlie",
+      "fcm_token": "fcm_token_789"
     }
   ],
   "next_host_index": 0,
@@ -43,13 +43,6 @@ Since Firebase uses a NoSQL structure, we should think in terms of documents rat
         "food": 4,
         "overall_experience": 5
       }
-    }
-  ],
-  "messages": [ // Perhaps not needed when we use Notifications
-    {
-      "sender": "player2@example.com",
-      "message": "I'm running late, sorry!",
-      "timestamp": "2024-03-22T19:45:00Z"
     }
   ]
 }
