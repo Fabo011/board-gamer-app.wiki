@@ -45,7 +45,7 @@ Here is the database document store schema:
       }
     }
   ],
-  "messages": [
+  "messages": [ // Perhaps not needed when we use Notifications
     {
       "sender": "player2@example.com",
       "message": "I'm running late, sorry!",
