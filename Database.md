@@ -20,7 +20,7 @@ Since Firebase uses a NoSQL structure, we should think in terms of documents rat
       "fcm_token": "fcm_token_789"
     }
   ],
-  "next_host_index": 0,
+  "next_host_index": 0, // Default is 0
   "events": [
     {
       "event_id": "evt123",
@@ -31,7 +31,7 @@ Since Firebase uses a NoSQL structure, we should think in terms of documents rat
       "game_votes": [
         {
           "game": "Chess",
-          "votes": 1 // Standard value is 0
+          "votes": 1 // Default value is 0
         },
         {
           "game": "Memory",
