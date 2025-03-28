@@ -43,6 +43,12 @@ Since Firebase uses a NoSQL structure, we should think in terms of documents rat
         "food": 4,
         "overall_experience": 5
       }
+     "cuisine": [
+       {
+          "kind": "Österreichisch",
+          "count": 0 // Default value is 0
+      },
+    ]
     }
   ]
 }
